@@ -65,7 +65,9 @@
     jdk25
     flutter
     dotnet-sdk_10
-    python3
+    (python3.withPackages (ps: [
+      ps.dbus-python
+    ]))
     go
     golangci-lint
     odin
