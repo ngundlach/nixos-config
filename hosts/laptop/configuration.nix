@@ -40,7 +40,7 @@
 
   users.users.nils = {
     isNormalUser = true;
-    extraGroups = ["wheel" "kvm" "libvirtd" "netbird-wt0"];
+    extraGroups = ["wheel" "kvm" "libvirtd" "netbird-wt0" "networkmanager"];
     packages = with pkgs; [
     ];
   };

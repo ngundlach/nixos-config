@@ -35,7 +35,6 @@
     brightnessctl
     playerctl
     bluetui
-    impala
     atuin
     wget
     curl
@@ -185,6 +184,7 @@ in {
   };
 
   programs = {
+    nm-applet.enable = true;
     hex.enable = true;
     virt-manager.enable = true;
     steam.enable = true;

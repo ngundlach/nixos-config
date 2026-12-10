@@ -1,18 +1,13 @@
-_: {
+{pkgs, ...}: {
   networking = {
     hostName = "maia";
     networkmanager = {
-      enable = false;
-    };
-    wireless = {
-      iwd = {
-        enable = true;
-        settings = {
-          General = {
-            EnableNetworkConfiguration = true;
-          };
-        };
-      };
+      enable = true;
+      wifi.backend = "iwd";
+      plugins = with pkgs; [
+        networkmanager-openconnect
+        networkmanager-openvpn
+      ];
     };
 
     nftables.enable = true;
@@ -31,13 +26,6 @@ _: {
         allowedTCPPorts = [53];
       };
     };
-    nameservers = [
-      "1.1.1.1"
-      "1.0.0.1"
-      "2606:4700:4700::1111"
-      "2606:4700:4700::1001"
-    ];
-    dhcpcd.extraConfig = "nohook resolv.conf";
   };
 
   hardware.bluetooth = {
@@ -53,7 +41,4 @@ _: {
       };
     };
   };
-
-  systemd.network.wait-online.enable = false;
-  boot.initrd.systemd.network.wait-online.enable = false;
 }
