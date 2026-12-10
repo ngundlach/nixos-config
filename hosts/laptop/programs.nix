@@ -144,6 +144,11 @@
     kdePackages.kmahjongg
   ];
 in {
+  nixpkgs.config.permittedInsecurePackages = [
+    "rider-2026.2.4"
+    "clion-2026.2.4.1"
+  ];
+
   environment.systemPackages = with pkgs;
     [
       dnsmasq
