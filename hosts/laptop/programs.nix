@@ -83,11 +83,11 @@
     vscode-fhs
     podman-compose
     podman-desktop
-    (withLibGL jetbrains.rust-rover)
-    (withLibGL jetbrains.rider)
-    (withLibGL jetbrains.idea)
-    (withLibGL jetbrains.clion)
-    (withLibGL jetbrains.datagrip)
+    (withLibGL rust-rover)
+    (withLibGL rider)
+    (withLibGL intellij-idea)
+    (withLibGL clion)
+    (withLibGL datagrip)
     (withLibGL android-studio)
     texliveBasic
     luaPackages.tree-sitter-cli
