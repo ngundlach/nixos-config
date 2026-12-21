@@ -31,11 +31,11 @@
 
 stdenv.mkDerivation {
   pname = "hex";
-  version = "3.4.0";
+  version = "3.9.1";
 
   src = fetchurl {
-    url = "https://anoma.ly/release/hex/files/8626eba4ff6aff8710631e5ec7d9a716f30306cff26aad9f1ba10b2d1707a7f7/hex.deb";
-    sha256 = "8626eba4ff6aff8710631e5ec7d9a716f30306cff26aad9f1ba10b2d1707a7f7";
+    url = "https://anoma.ly/release/hex/files/5efbdb767a7fab0c07316f09d6379ee8f064ff2b62a8f57d1e6fdda9e1f73b09/hex.deb";
+    sha256 = "5efbdb767a7fab0c07316f09d6379ee8f064ff2b62a8f57d1e6fdda9e1f73b09";
   };
 
   nativeBuildInputs = [
