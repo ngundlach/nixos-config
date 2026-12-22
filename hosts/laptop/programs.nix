@@ -60,6 +60,7 @@
   dev = with pkgs; [
     geckodriver
     ansible
+    k9s
     kubectl
     kubernetes-helm
     jdk25
